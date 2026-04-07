@@ -9,6 +9,12 @@ import matplotlib.animation as animation
 import numpy as np
 from labjack import ljm
 
+# Ensure data directory exists
+try:
+    os.mkdir(".//data")
+except OSError:
+    pass
+
 # --- Configuration ---
 # AIN0=Tank, AIN1=GSE, AIN2=Chamber, AIN3=FuelInlet, AIN4=Thrust, AIN6=NoxInlet
 ANALOG_INPUT_CHANNELS = ["AIN0", "AIN1", "AIN2", "AIN3", "AIN4", "AIN6"] 
