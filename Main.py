@@ -121,7 +121,7 @@ def start_recording(event):
         is_recording = True
         recording_start_time = datetime.now()
         script_dir = os.path.dirname(os.path.abspath(__file__))
-        file_basename = f"labjack_data_{datetime.now().strftime('%Y-%m-%d_%H-%M-%S')}.csv"
+        file_basename = f"\\data\\labjack_data_{datetime.now().strftime('%Y-%m-%d_%H-%M-%S')}.csv"
         filename = os.path.join(script_dir, file_basename)
         
         csv_file = open(filename, 'w', newline='')
